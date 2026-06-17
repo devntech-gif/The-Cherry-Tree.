@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Cherry Tree Cafe | Lucknow's Finest Artisanal Cafe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dotted-leader {
+            flex-grow: 1;
+            border-bottom: 2px dotted #E5DED8;
+            margin: 0 12px;
+            position: relative;
+            top: -5px;
+        }
+        .ambient-shadow {
+            box-shadow: 0 8px 30px rgba(74, 55, 40, 0.08);
+        }
+        .cherry-gradient {
+            background: linear-gradient(180deg, rgba(97, 0, 0, 0) 0%, rgba(97, 0, 0, 0.4) 100%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fff8f5",
+                        "on-primary-container": "#ff907f",
+                        "on-background": "#28180b",
+                        "outline": "#8e706b",
+                        "secondary": "#605e5a",
+                        "on-primary-fixed-variant": "#920703",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#252f25",
+                        "outline-variant": "#e3beb8",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#ffeadc",
+                        "inverse-primary": "#ffb4a8",
+                        "surface-dim": "#f2d4bf",
+                        "on-secondary-fixed-variant": "#484743",
+                        "primary-fixed": "#ffdad4",
+                        "primary-container": "#8b0000",
+                        "background": "#fff8f5",
+                        "tertiary-container": "#3b453b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fff8f5",
+                        "surface-container": "#ffeadc",
+                        "surface-container-highest": "#fbddc7",
+                        "tertiary-fixed": "#dae6d7",
+                        "surface-tint": "#b52619",
+                        "secondary-container": "#e6e2dc",
+                        "on-tertiary-fixed": "#141e15",
+                        "secondary-fixed": "#e6e2dc",
+                        "on-secondary-container": "#666460",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#ffede2",
+                        "on-surface-variant": "#5a403c",
+                        "secondary-fixed-dim": "#c9c6c1",
+                        "surface-container-low": "#fff1e9",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "on-secondary-fixed": "#1c1c18",
+                        "on-tertiary-fixed-variant": "#3f493f",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#28180b",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#410000",
+                        "inverse-surface": "#3f2d1e",
+                        "tertiary-fixed-dim": "#becabc",
+                        "primary": "#610000",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#fbddc7",
+                        "on-tertiary-container": "#a7b2a5",
+                        "surface-container-high": "#ffe3cf"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "container-max": "1200px",
+                        "unit": "8px",
+                        "margin-desktop": "48px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-bright text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="bg-surface fixed top-0 w-full z-[100] border-b border-outline-variant/30 shadow-sm h-20 flex items-center">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-3 cursor-pointer">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="local_cafe">local_cafe</span>
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">The Cherry Tree</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1 transition-colors duration-300" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Menu</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Reviews</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-md text-label-md hover:bg-primary-container transition-all active:opacity-70 shadow-md">
+                Book Table
+            </button>
+</nav>
+</header>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative h-[751px] w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Cafe Interior" class="w-full h-full object-cover" data-alt="A luxurious and cozy cafe interior in Lucknow, featuring plush velvet seating in deep cherry red and sage green. The space is filled with warm, natural sunlight filtering through large arched windows, illuminating polished wood tables and artisanal pastry displays. The atmosphere is sophisticated and inviting, with a focus on high-end architectural details and a serene, premium ambiance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlq9RQ5bfvUFpSvD5ZFKCb1Wz2ocLbM_-itdmV5zXFDeRiJA1jWvFmIY2dnOQjz4vCBRcz_lDN4AK7W-BlGgg1wXk_6zFqXK5-qwnsf_dGUauOxJufowFEBYqDdgoAajuPMSpr1Xa_0SZ_Px9yk1H5FUxO4vbpcjkxsNFogbEvQV1ve2D3DREwmZ548gLZZMW6AYrmj_377MXZdU7c4Jb2w7OidCVaFHdY0UQYhwG3RYVdE9SVsrcZpEo0Z8uwmRkWBoAVK8M8ILY"/>
+<div class="absolute inset-0 cherry-gradient mix-blend-multiply opacity-40"></div>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full text-white">
+<div class="max-w-2xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md font-label-md text-label-md mb-6 border border-white/30">LUCKNOW'S FINEST</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-4 drop-shadow-lg">The Cherry Tree Cafe</h2>
+<p class="font-body-lg text-body-lg mb-10 text-white/90 leading-relaxed max-w-xl">
+                        Experience the comfort of a sun-drenched courtyard and the refinement of artisanal craftsmanship in the heart of Hazratganj.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-2 group shadow-xl">
+                            EXPLORE MENU 
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Info Bar & Quick Actions -->
+<section class="relative z-20 -mt-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Info Bar -->
+<div class="lg:col-span-7 bg-surface-container-lowest ambient-shadow rounded-2xl p-8 flex flex-wrap items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">4.4</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">8,370 Reviews</p>
+</div>
+</div>
+<div class="h-10 w-px bg-outline-variant/30 hidden sm:block"></div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">₹200–600</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Average Per Person</p>
+</div>
+</div>
+<div class="h-10 w-px bg-outline-variant/30 hidden sm:block"></div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="schedule" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-tertiary">Open</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Until 11:00 PM</p>
+</div>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="lg:col-span-5 grid grid-cols-3 gap-4">
+<button class="flex flex-col items-center justify-center gap-2 bg-primary text-on-primary rounded-2xl p-4 ambient-shadow hover:scale-[1.02] transition-transform active:scale-95">
+<span class="material-symbols-outlined text-3xl" data-icon="event_seat">event_seat</span>
+<span class="font-label-sm text-[10px] uppercase tracking-widest text-center">Reserve</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 bg-surface-container-highest text-primary rounded-2xl p-4 ambient-shadow hover:scale-[1.02] transition-transform active:scale-95">
+<span class="material-symbols-outlined text-3xl" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-label-sm text-[10px] uppercase tracking-widest text-center">Order Online</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 bg-white border border-outline-variant text-on-surface rounded-2xl p-4 ambient-shadow hover:scale-[1.02] transition-transform active:scale-95">
+<span class="material-symbols-outlined text-3xl" data-icon="near_me">near_me</span>
+<span class="font-label-sm text-[10px] uppercase tracking-widest text-center">Directions</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Highlights (Menu Categories) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Our Signature Offerings</h3>
+<p class="text-on-surface-variant font-body-md max-w-lg mx-auto">Handcrafted with passion, served with elegance.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Bakery -->
+<div class="group relative rounded-3xl overflow-hidden aspect-[4/5] ambient-shadow">
+<img alt="Fresh Bakery" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A close-up, high-detail photo of freshly baked sourdough bread and golden flaky croissants on a marble surface. The lighting is soft and golden, accentuating the textures of the crust and the artisanal quality. The scene is styled in a modern cafe aesthetic with a warm, organic color palette of creams and earth tones, evoking a sense of morning freshness and comfort." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5H5gnQRuySn5e0sxLcWn5f7YHE6jfKPKYF5Lqe5WsSsTJc3GxcBireuq4T_9BnHXtib1hBQbiaeGHzYy14wqp1hs5DfH6dJrQ7RMKthXhjf7fvea4iAOjqdqNDPrKcMzt6b0Hi3homFO58TVDJ2d1pgiRkKwCEPIfiH28XQwoxZHb4EoJJi_xCy1FIA3luevb8TS-usfyWzE9HimsZVFaoPktds18I0B3orf-UPWP0zLETfjzvfyMihd1kxpshNI-nT8z02XssxE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2">Artisanal Bakery</h4>
+<p class="text-white/80 font-body-md mb-4">Freshly baked breads and decadent pastries made every dawn.</p>
+<span class="text-white font-label-md text-label-md flex items-center gap-2">View Selection <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span></span>
+</div>
+</div>
+<!-- Coffee -->
+<div class="group relative rounded-3xl overflow-hidden aspect-[4/5] ambient-shadow">
+<img alt="Gourmet Coffee" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An exquisite pour-over coffee setup with steam rising from a clear glass carafe. The scene features dark roasted beans scattered on a rustic wooden table, with soft, directional lighting highlighting the rich amber color of the coffee. The mood is sophisticated and quiet, reflecting a premium artisanal coffee experience with deep cherry and wood-toned accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ9yeIM5q02ZuIGfX1erQPX6xph3naaUI8r2M1nBkqh-jPKQ8C1jRPMuWg2vErIcqzA_JYnFD3lviOLhhufqzKdccjiabmyjPVwd9MUwVi0kxwtskCf2N5Oo_ahql_jKQYGH0O3rsd_eEyx2186N0_ZQ7PAAI8j-kR7DyZLNlA9sYqYu_GQXurhwQbjMs3C0HWQvf8LG1NYr1Cl0LnqDEbGMwpubm7uANlfdfzQz5CvaCPrpyFHmo16uK3DaCo7xhFWG9ddQlHt30"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2">Roasted Coffee</h4>
+<p class="text-white/80 font-body-md mb-4">Ethically sourced beans, roasted in small batches for the perfect cup.</p>
+<span class="text-white font-label-md text-label-md flex items-center gap-2">View Selection <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span></span>
+</div>
+</div>
+<!-- Breakfast -->
+<div class="group relative rounded-3xl overflow-hidden aspect-[4/5] ambient-shadow">
+<img alt="Healthy Breakfast" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A beautifully plated avocado toast on artisanal sourdough bread, topped with a perfectly poached egg and vibrant microgreens. The plate sits on a sage green ceramic dish against a cream-colored linen background. The lighting is bright and airy, creating a healthy, appetizing, and high-end breakfast scene that feels organic and contemporary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPtb6VdN015AqWBo5b5BDykVikl17i-goTVvaRJIUU13IHcjc3j6vE8c-MPINGLC0707gmq7oK89MxVxCLOohSY8xiS2qOzLUcIIc_kp2rp3tX-Rn8MashFwq2houfrMAyYPN_kdbs3G6xZrbJmCUXWadTTKnrHVofamYNvMNtrwHwd0i1d2DYueteuqlPtjqIcWgoaGklDNx5S7ZJ4OHQIVMZq_xw1B355IPWKOy-v7VfR9xto6IQdfGrYXluy6KX7IDGqnoa-DU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h4 class="font-headline-sm text-headline-sm text-white mb-2">Gourmet Breakfast</h4>
+<p class="text-white/80 font-body-md mb-4">Start your day with our curated selection of global breakfast favorites.</p>
+<span class="text-white font-label-md text-label-md flex items-center gap-2">View Selection <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span></span>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Badges -->
+<section class="bg-surface-container py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<span class="font-label-md text-label-md text-primary mb-4 block uppercase tracking-widest">Find Us</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6">In the Heart of Hazratganj</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                            Located in the historic Habibullah Estate, we offer a sanctuary away from the city's hustle, perfect for slow mornings and refined evenings.
+                        </p>
+<div class="flex items-start gap-4 mb-10">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div>
+<p class="font-body-lg text-on-surface">11, Habibullah Estate Rd, Hazratganj, Lucknow, Uttar Pradesh 226001</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-4">
+<div class="flex items-center gap-2 bg-tertiary/10 text-tertiary px-4 py-2 rounded-lg font-label-md text-label-md">
+<span class="material-symbols-outlined text-lg" data-icon="restaurant" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+                                Dine-in
+                            </div>
+<div class="flex items-center gap-2 bg-tertiary/10 text-tertiary px-4 py-2 rounded-lg font-label-md text-label-md">
+<span class="material-symbols-outlined text-lg" data-icon="takeout_dining" style="font-variation-settings: 'FILL' 1;">takeout_dining</span>
+                                Takeaway
+                            </div>
+<div class="flex items-center gap-2 bg-tertiary/10 text-tertiary px-4 py-2 rounded-lg font-label-md text-label-md">
+<span class="material-symbols-outlined text-lg" data-icon="sanitizer" style="font-variation-settings: 'FILL' 1;">sanitizer</span>
+                                No-contact delivery
+                            </div>
+</div>
+</div>
+<div class="relative group rounded-3xl overflow-hidden ambient-shadow h-[400px]">
+<img alt="Map Location" class="w-full h-full object-cover" data-location="Lucknow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-TzdvLpKPVxQ1_HaxMKWd6lOciKwm0eTwtatfElrDNfnl5xGRt73alcXIkVCRWpNZYzzZvmvv7O8el04M8DjcdRZkjG4clr6BFCxKK3PeGOfv7cvlDHAZ4mAqLdnXaapfV7m9l6bfCS0lMwy8Gk-2Df88VLImf1lORGtjzcEqKHxzMsRH7ZRTjR-S202bZ41m4w245-xOsHV_nPk_9Xy7Xb7eiaEnlLNVUWnnVxp26CGgvZUcB1IvbwgR1WGQTASHvo2_Ci8GXU4"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-white p-4 rounded-full shadow-2xl animate-bounce">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Teaser -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-16">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">What Our Guests Say</h3>
+<p class="text-on-surface-variant font-body-md">Join over 8,000 delighted patrons.</p>
+</div>
+<button class="text-primary font-label-md text-label-md flex items-center gap-2 hover:underline">
+                    Read all reviews <span class="material-symbols-outlined" data-icon="trending_flat">trending_flat</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Review 1 -->
+<div class="bg-white p-10 rounded-3xl ambient-shadow border border-outline-variant/20 relative">
+<span class="material-symbols-outlined text-surface-container-highest text-7xl absolute top-6 right-8 opacity-40 select-none" data-icon="format_quote">format_quote</span>
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface mb-8 italic">
+                        "The absolute best coffee in Lucknow. The atmosphere in the morning with the sun hitting the wood tables is magical. Their sourdough croissants are a must-try!"
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container">
+<img alt="Reviewer" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5ww0wBuRAkPJbHStaZpgsMiW85pBY8NaNsC-1kZgGbS093aMeyeKzWtiPZ-NvQfcdGlDUm-Fl1gYVGxmd91SkTAdpg5rzdelicLzr8dFtlD84IPD-yjBQOGDrDCaQ_5QUTFMqnPZ_Xxq1xmdxPifAw1kYTeGCyiSzUno2RiNNcUMkalCTmkKV8QAPHnXydl3y2Jy0jNw6g1dIF0itDHgIWw5XDkgxIRiKhKlGYjZ7mFbPPLgI8xdUgi1ad2IrygIpOG0BjNG5gXk"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Aditya Sharma</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Local Guide • 2 weeks ago</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-white p-10 rounded-3xl ambient-shadow border border-outline-variant/20 relative">
+<span class="material-symbols-outlined text-surface-container-highest text-7xl absolute top-6 right-8 opacity-40 select-none" data-icon="format_quote">format_quote</span>
+<div class="flex gap-1 text-primary mb-6">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface mb-8 italic">
+                        "An oasis in Hazratganj. Perfect for client meetings or just reading a book. The staff is exceptionally polite, and the blueberry cheesecake is heavenly."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container">
+<img alt="Reviewer" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEocCJtICoTGf_hyhORJUZGq83RZtAndeRID1kRJjodDBU2mafSySGQU0FLnP9bXiO-3naFVLFhFjgkjL5ZFfWxQaZhcqaaLqgPPC3uZlE-qzsed863iANYr7fpsmomzyHo3h4-oKOZET-GTCrkD6FqJDlZCE64HWd2oc_zYywJpKhnwqw_wropPadZPhUJzdBcFGgPqyY_EwgFDYlJF0jIpLvyA4ILSyCMGiwn31XduT0ifREDq_8_t4S-oRvXIdk1nnoQdXvCrg"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Priya Verma</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Verified Guest • 1 month ago</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest text-on-surface py-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-gutter pb-12 border-b border-outline-variant/30">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="local_cafe">local_cafe</span>
+<h5 class="font-headline-sm text-headline-sm text-on-surface">The Cherry Tree</h5>
+</div>
+<div class="flex flex-wrap gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm cursor-pointer hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm cursor-pointer hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl" data-icon="photo_camera">photo_camera</span>
+</div>
+</div>
+</div>
+<div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 The Cherry Tree Cafe. Crafted in Lucknow.</p>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-sm text-label-sm">Made with love for Lucknow</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple intersection observer for reveal animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Instant reveal for hero and info bar
+        const immediateElements = document.querySelectorAll('header, section:nth-child(1), section:nth-child(2)');
+        immediateElements.forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-10');
+            el.classList.add('opacity-100');
+        });
+    </script>
+</body></html>
